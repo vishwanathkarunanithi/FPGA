@@ -1,0 +1,68 @@
+# ==========================================
+# Constraints for MAC with UART, LEDs, and 7-Segment Displays
+# ==========================================
+
+# 20 MHz Onboard Clock (Using the PLL clock on E10 instead of E7)
+NET "clk" LOC = "E10" | IOSTANDARD = LVCMOS33;
+
+# UART TX and RX Pins (USB Serial Port)
+NET "rxd" LOC = "P11" | IOSTANDARD = LVCMOS33; # FPGA Receives from USB TXD
+NET "txd" LOC = "M11" | IOSTANDARD = LVCMOS33; # FPGA Transmits to USB RXD
+
+# 16 LEDs (L40 to L55) to show 16-bit Accumulator Output
+NET "leds[0]" LOC = "A8" | IOSTANDARD = LVCMOS33;
+NET "leds[1]" LOC = "C8" | IOSTANDARD = LVCMOS33;
+NET "leds[2]" LOC = "E8" | IOSTANDARD = LVCMOS33;
+NET "leds[3]" LOC = "C7" | IOSTANDARD = LVCMOS33;
+NET "leds[4]" LOC = "A6" | IOSTANDARD = LVCMOS33;
+NET "leds[5]" LOC = "C6" | IOSTANDARD = LVCMOS33;
+NET "leds[6]" LOC = "E6" | IOSTANDARD = LVCMOS33;
+NET "leds[7]" LOC = "A5" | IOSTANDARD = LVCMOS33;
+NET "leds[8]" LOC = "C5" | IOSTANDARD = LVCMOS33;
+NET "leds[9]" LOC = "F5" | IOSTANDARD = LVCMOS33;
+NET "leds[10]" LOC = "E4" | IOSTANDARD = LVCMOS33;
+NET "leds[11]" LOC = "B3" | IOSTANDARD = LVCMOS33;
+NET "leds[12]" LOC = "A2" | IOSTANDARD = LVCMOS33;
+NET "leds[13]" LOC = "B1" | IOSTANDARD = LVCMOS33;
+NET "leds[14]" LOC = "C1" | IOSTANDARD = LVCMOS33;
+NET "leds[15]" LOC = "D1" | IOSTANDARD = LVCMOS33;
+
+# 7-Segment Display 1 (Most Significant Digit)
+NET "disp1[7]" LOC = "T7" | IOSTANDARD = LVCMOS33; # a
+NET "disp1[6]" LOC = "P7" | IOSTANDARD = LVCMOS33; # b
+NET "disp1[5]" LOC = "N5" | IOSTANDARD = LVCMOS33; # c
+NET "disp1[4]" LOC = "P1" | IOSTANDARD = LVCMOS33; # d
+NET "disp1[3]" LOC = "P2" | IOSTANDARD = LVCMOS33; # e
+NET "disp1[2]" LOC = "L8" | IOSTANDARD = LVCMOS33; # f
+NET "disp1[1]" LOC = "N8" | IOSTANDARD = LVCMOS33; # g
+NET "disp1[0]" LOC = "N4" | IOSTANDARD = LVCMOS33; # dp
+
+# 7-Segment Display 2
+NET "disp2[7]" LOC = "P6" | IOSTANDARD = LVCMOS33; # a
+NET "disp2[6]" LOC = "N6" | IOSTANDARD = LVCMOS33; # b
+NET "disp2[5]" LOC = "M6" | IOSTANDARD = LVCMOS33; # c
+NET "disp2[4]" LOC = "N1" | IOSTANDARD = LVCMOS33; # d
+NET "disp2[3]" LOC = "N3" | IOSTANDARD = LVCMOS33; # e
+NET "disp2[2]" LOC = "T6" | IOSTANDARD = LVCMOS33; # f
+NET "disp2[1]" LOC = "M7" | IOSTANDARD = LVCMOS33; # g
+NET "disp2[0]" LOC = "M5" | IOSTANDARD = LVCMOS33; # dp
+
+# 7-Segment Display 3
+NET "disp3[7]" LOC = "P5" | IOSTANDARD = LVCMOS33; # a
+NET "disp3[6]" LOC = "P4" | IOSTANDARD = LVCMOS33; # b
+NET "disp3[5]" LOC = "L4" | IOSTANDARD = LVCMOS33; # c
+NET "disp3[4]" LOC = "L5" | IOSTANDARD = LVCMOS33; # d
+NET "disp3[3]" LOC = "L7" | IOSTANDARD = LVCMOS33; # e
+NET "disp3[2]" LOC = "R1" | IOSTANDARD = LVCMOS33; # f
+NET "disp3[1]" LOC = "R2" | IOSTANDARD = LVCMOS33; # g
+NET "disp3[0]" LOC = "L3" | IOSTANDARD = LVCMOS33; # dp
+
+# 7-Segment Display 4 (Least Significant Digit)
+NET "disp4[7]" LOC = "T4" | IOSTANDARD = LVCMOS33; # a
+NET "disp4[6]" LOC = "T3" | IOSTANDARD = LVCMOS33; # b
+NET "disp4[5]" LOC = "M2" | IOSTANDARD = LVCMOS33; # c
+NET "disp4[4]" LOC = "M3" | IOSTANDARD = LVCMOS33; # d
+NET "disp4[3]" LOC = "M4" | IOSTANDARD = LVCMOS33; # e
+NET "disp4[2]" LOC = "T5" | IOSTANDARD = LVCMOS33; # f
+NET "disp4[1]" LOC = "R5" | IOSTANDARD = LVCMOS33; # g
+NET "disp4[0]" LOC = "M1" | IOSTANDARD = LVCMOS33; # dp
